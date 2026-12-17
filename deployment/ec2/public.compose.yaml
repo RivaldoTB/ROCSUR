@@ -1,0 +1,8 @@
+# Applied only after explicit approval to expose the web origin.
+services:
+  proxy:
+    ports: ['0.0.0.0:80:80', '0.0.0.0:443:443']
+    volumes:
+      - ./nginx-public.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./tls-challenges:/var/www/acme:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro

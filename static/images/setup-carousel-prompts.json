@@ -1,0 +1,32 @@
+{
+  "predator": {
+    "tool": "built-in image_gen",
+    "mode": "edit",
+    "transparent_background": true,
+    "original": "setup-predator-original.png",
+    "output": "setup-predator-cutout.png",
+    "prompt": "This is an image editing / background removal task, NOT a new illustration. Keep the input image square with exactly the original composition. ERASE every white background/tabletop pixel around the equipment to fully TRANSPARENT alpha=0, including gaps between equipment and monitor stand. No shadows, no gray glow, no gradient, no new background, no floor whatsoever. Keep the actual white colored hardware opaque. Retain exactly all supplied equipment and screen content in their exact original positions. Output RGBA PNG with fully transparent empty background and fully preserved equipment foreground. Do not render an example backdrop or checkerboard.",
+    "original_absolute": "C:\\Users\\rival\\Documents\\Codex\\2026-11-11\\pod\\work\\rocsur-python\\static\\images\\setup-predator-original.png",
+    "output_absolute": "C:\\Users\\rival\\Documents\\Codex\\2026-11-11\\pod\\work\\rocsur-python\\static\\images\\setup-predator-cutout.png"
+  },
+  "msi": {
+    "tool": "built-in image_gen",
+    "mode": "edit",
+    "transparent_background": true,
+    "original": "setup-msi-original.png",
+    "output": "setup-msi-cutout.png",
+    "prompt": "Edit the attached MSI-inspired black/orange gaming setup. Remove ONLY the white background and white floor. Produce a transparent alpha cutout preserving the entire exact monitor screen illustration, tower, keyboard, mouse and headset with stand, their arrangement, branding, proportions and orange lighting. Do not add, redesign, crop or replace products. Remove white background in gaps between objects and under monitor stand. No opaque floor or new background. Small transparent margins. Transparent PNG.",
+    "original_absolute": "C:\\Users\\rival\\Documents\\Codex\\2026-11-11\\pod\\work\\rocsur-python\\static\\images\\setup-msi-original.png",
+    "output_absolute": "C:\\Users\\rival\\Documents\\Codex\\2026-11-11\\pod\\work\\rocsur-python\\static\\images\\setup-msi-cutout.png"
+  },
+  "alienware": {
+    "tool": "built-in image_gen",
+    "mode": "edit",
+    "transparent_background": true,
+    "original": "setup-alienware-original.png",
+    "output": "setup-alienware-cutout.png",
+    "prompt": "This is an image editing / background removal task, NOT a new illustration. Keep the input image square with exactly the original composition. ERASE every white background/tabletop pixel around the equipment to fully TRANSPARENT alpha=0, including gaps between equipment and monitor stand. No shadows, no gray glow, no gradient, no new background, no floor whatsoever. Keep the actual white colored hardware opaque. Retain exactly all supplied equipment and racing-car screen content in their exact original positions. Output RGBA PNG with fully transparent empty background and fully preserved equipment foreground. Do not render an example backdrop or checkerboard.",
+    "original_absolute": "C:\\Users\\rival\\Documents\\Codex\\2026-11-11\\pod\\work\\rocsur-python\\static\\images\\setup-alienware-original.png",
+    "output_absolute": "C:\\Users\\rival\\Documents\\Codex\\2026-11-11\\pod\\work\\rocsur-python\\static\\images\\setup-alienware-cutout.png"
+  }
+}

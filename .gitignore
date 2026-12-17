@@ -1,0 +1,26 @@
+.venv/
+.env
+runtime/
+__pycache__/
+*.pyc
+
+.wrangler/
+
+.railway/
+
+# Credenciales y copias privadas
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.log
+*.bak
+*.dump
+*.zip
+*.tar.gz
+*.license
+*owner.json
+*license.txt
+node_modules/

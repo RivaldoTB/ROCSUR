@@ -1,0 +1,1 @@
+{% set mark=brand_identity(p) %}<span class="brand-mark" data-brand="{{ mark.key }}">{% if mark.logo %}<img src="{{ mark.logo }}" alt="{{ mark.name }}" class="{{ 'is-wordmark' if mark.wordmark else 'is-symbol' }}" width="160" height="38" loading="lazy">{% endif %}{% if not mark.wordmark or not mark.logo %}<span>{{ mark.name }}</span>{% endif %}</span>

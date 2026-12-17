@@ -1,0 +1,13 @@
+.env
+.env.*
+**/.env
+**/.env.*
+**/*.pem
+.venv
+runtime
+__pycache__
+.git
+*.zip
+node_modules
+deployment/pages/public/static
+deployment/tests

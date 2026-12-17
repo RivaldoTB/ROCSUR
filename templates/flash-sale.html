@@ -1,0 +1,14 @@
+{% set p = g.flash_sale %}
+{% if p %}
+<section class="flash-sale" id="oferta-relampago" data-flash-sale="{{ p.advertisedSale.endsAt }}" aria-labelledby="flash-title">
+  <div class="flash-sale-copy">
+    <span class="flash-sale-tag">Oferta relámpago</span>
+    <strong class="flash-sale-discount">−{{ p.advertisedSale.discount }}<small>%</small></strong>
+    <h2 id="flash-title">{{ p.name }}</h2>
+    <p class="flash-sale-prices"><strong>{{ money(p.price) }}</strong> <del>{{ money(p.originalPrice) }}</del></p>
+    <p class="flash-sale-until"><span data-flash-label>Termina el</span> <time data-flash-clock>{{ p.advertisedSale.endsAt | lima_deadline }}</time></p>
+    <a class="primary" href="/producto/{{ p.slug }}">Ver set completo <span aria-hidden="true">↗</span></a>
+  </div>
+  <img src="{{ asset(image(p)) }}" alt="{{ p.name }}" width="540" height="540" loading="lazy">
+</section>
+{% endif %}

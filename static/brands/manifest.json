@@ -1,0 +1,246 @@
+{
+  "asus": {
+    "logo": "/static/brands/asus.svg",
+    "color": "000000",
+    "source": "https://www.asus.com",
+    "asset_source": "https://cdn.simpleicons.org/asus/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "msi": {
+    "logo": "/static/brands/msi.svg",
+    "color": "FF0000",
+    "source": "https://www.msi.com/page/brochure",
+    "asset_source": "https://cdn.simpleicons.org/msi/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "lenovo": {
+    "logo": "/static/brands/lenovo.svg",
+    "color": "E2231A",
+    "source": "https://news.lenovo.com/press-kits/",
+    "asset_source": "https://cdn.simpleicons.org/lenovo/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "hp": {
+    "logo": "/static/brands/hp.svg",
+    "color": "0096D6",
+    "source": "https://brandcentral.hp.com/us/en/elements/hp-logo.html",
+    "asset_source": "https://cdn.simpleicons.org/hp/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "acer": {
+    "logo": "/static/brands/acer.svg",
+    "color": "83B81A",
+    "source": "https://www.acer.com",
+    "asset_source": "https://cdn.simpleicons.org/acer/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "corsair": {
+    "logo": "/static/brands/corsair.svg",
+    "color": "231F20",
+    "source": "https://www.corsair.com/newsroom/company-logos",
+    "asset_source": "https://cdn.simpleicons.org/corsair/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "dell": {
+    "logo": "/static/brands/dell.svg",
+    "color": "007DB8",
+    "source": "https://www.dell.com",
+    "asset_source": "https://cdn.simpleicons.org/dell/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "coolermaster": {
+    "logo": "/static/brands/coolermaster.svg",
+    "color": "1E1E28",
+    "source": "https://www.coolermaster.com/branding",
+    "asset_source": "https://cdn.simpleicons.org/coolermaster/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "nzxt": {
+    "logo": "/static/brands/nzxt.svg",
+    "color": "000000",
+    "source": "https://nzxt.com",
+    "asset_source": "https://cdn.simpleicons.org/nzxt/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "apple": {
+    "logo": "/static/brands/apple.svg",
+    "color": "000000",
+    "source": "https://www.apple.com",
+    "asset_source": "https://cdn.simpleicons.org/apple/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "amd": {
+    "logo": "/static/brands/amd.svg",
+    "color": "ED1C24",
+    "source": "https://www.amd.com",
+    "asset_source": "https://cdn.simpleicons.org/amd/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "intel": {
+    "logo": "/static/brands/intel.svg",
+    "color": "0071C5",
+    "source": "https://www.intel.com/content/www/us/en/newsroom/resources/press-kits-intel-overview.html",
+    "asset_source": "https://cdn.simpleicons.org/intel/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "nvidia": {
+    "logo": "/static/brands/nvidia.svg",
+    "color": "76B900",
+    "source": "https://www.nvidia.com/en-us",
+    "asset_source": "https://cdn.simpleicons.org/nvidia/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "redragon": {
+    "logo": "/static/brands/redragon.svg",
+    "color": "E60012",
+    "source": "https://redragonshop.com",
+    "asset_source": "https://cdn.simpleicons.org/redragon/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "anycubic": {
+    "logo": "/static/brands/anycubic.svg",
+    "color": "476695",
+    "source": "https://store.anycubic.com/pages/firmware-software",
+    "asset_source": "https://cdn.simpleicons.org/anycubic/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "bose": {
+    "logo": "/static/brands/bose.svg",
+    "color": "000000",
+    "source": "https://www.bose.com",
+    "asset_source": "https://cdn.simpleicons.org/bose/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "elgato": {
+    "logo": "/static/brands/elgato.svg",
+    "color": "101010",
+    "source": "https://www.elgato.com/en/media-room",
+    "asset_source": "https://cdn.simpleicons.org/elgato/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "creality": {
+    "logo": "/static/brands/creality.svg",
+    "color": "000000",
+    "source": "https://www.creality.com",
+    "asset_source": "https://cdn.simpleicons.org/creality/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "deepcool": {
+    "logo": "/static/brands/deepcool.svg",
+    "color": "068584",
+    "source": "https://www.deepcool.com",
+    "asset_source": "https://cdn.simpleicons.org/deepcool/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "dji": {
+    "logo": "/static/brands/dji.svg",
+    "color": "000000",
+    "source": "https://www.dji.com",
+    "asset_source": "https://cdn.simpleicons.org/dji/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "elegoo": {
+    "logo": "/static/brands/elegoo.svg",
+    "color": "2C3A83",
+    "source": "https://www.elegoo.com/pages/download",
+    "asset_source": "https://cdn.simpleicons.org/elegoo/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "epson": {
+    "logo": "/static/brands/epson.svg",
+    "color": "003399",
+    "source": "https://global.epson.com/IR/library/",
+    "asset_source": "https://cdn.simpleicons.org/epson/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "fujifilm": {
+    "logo": "/static/brands/fujifilm.svg",
+    "color": "FB0020",
+    "source": "https://www.fujifilm.com",
+    "asset_source": "https://cdn.simpleicons.org/fujifilm/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "hyperx": {
+    "logo": "/static/brands/hyperx.svg",
+    "color": "E21836",
+    "source": "https://ca.hyperx.com/cdn/shop/files/image_placeholder.svg",
+    "asset_source": "https://cdn.simpleicons.org/hyperx/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "jbl": {
+    "logo": "/static/brands/jbl.svg",
+    "color": "FF3300",
+    "source": "https://www.jbl.com",
+    "asset_source": "https://cdn.simpleicons.org/jbl/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "kingston": {
+    "logo": "/static/brands/kingston.svg",
+    "color": "000000",
+    "source": "https://www.kingston.com",
+    "asset_source": "https://cdn.simpleicons.org/kingstontechnology/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "lg": {
+    "logo": "/static/brands/lg.svg",
+    "color": "A50034",
+    "source": "https://www.lg.com/global/our-brand/brand-expression/elements/logo/index.jsp",
+    "asset_source": "https://cdn.simpleicons.org/lg/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "razer": {
+    "logo": "/static/brands/razer.svg",
+    "color": "00FF00",
+    "source": "https://press.razer.com",
+    "asset_source": "https://cdn.simpleicons.org/razer/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "samsung": {
+    "logo": "/static/brands/samsung.svg",
+    "color": "1428A0",
+    "source": "https://www.samsung.com/us/about-us/brand-identity/logo/",
+    "asset_source": "https://cdn.simpleicons.org/samsung/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "seagate": {
+    "logo": "/static/brands/seagate.svg",
+    "color": "6EBE49",
+    "source": "https://branding.seagate.com/productpage/3fc51aba-c35a-4eff-a833-a258b0440bd2",
+    "asset_source": "https://cdn.simpleicons.org/seagate/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "sony": {
+    "logo": "/static/brands/sony.svg",
+    "color": "FFFFFF",
+    "source": "https://www.sony.com",
+    "asset_source": "https://cdn.simpleicons.org/sony/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "tplink": {
+    "logo": "/static/brands/tplink.svg",
+    "color": "4ACBD6",
+    "source": "https://www.tp-link.com",
+    "asset_source": "https://cdn.simpleicons.org/tplink/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "wacom": {
+    "logo": "/static/brands/wacom.svg",
+    "color": "000000",
+    "source": "https://support.wacom.com/hc/en-us",
+    "asset_source": "https://cdn.simpleicons.org/wacom/ffffff?viewbox=auto",
+    "wordmark": true
+  },
+  "xiaomi": {
+    "logo": "/static/brands/xiaomi.svg",
+    "color": "FF6900",
+    "source": "https://www.mi.com/global",
+    "asset_source": "https://cdn.simpleicons.org/xiaomi/ffffff?viewbox=auto",
+    "wordmark": false
+  },
+  "gigabyte": {
+    "logo": "/static/brands/gigabyte.svg",
+    "color": "005BAC",
+    "wordmark": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Gigabyte_Technology_logo_20080107.svg"
+  }
+}

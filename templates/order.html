@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% block content %}<div class="container utility"><span class="eyebrow">SOLICITUD REGISTRADA</span><h1>Tu próximo upgrade <em>ya está en camino a confirmarse.</em></h1><div class="panel order-confirm"><h2>Pedido {{ order.order_number }}</h2><p>Estado: <b>{{ order.status }}</b></p>{% for item in order['items'] %}<div class="summary-item"><img src="{{ asset(item.image) }}" alt="{{ item.name }}"><span>{{ item.name }}<small>{{ item.quantity }} unidades</small></span><b>{{ money(item.price*item.quantity) }}</b></div>{% endfor %}<div class="total-line"><span>{{ 'Total de productos' if order.payment_method == 'mercadopago' else 'Total referencial' }}</span><b>{{ money(order.total) }}</b></div>{% if order.payment_method == 'mercadopago' %}
+<p>Pago con <b>Mercado Pago</b>. Estado: <b>{{ {'pagado':'Acreditado','pendiente':'Pendiente de verificación','rechazado':'Rechazado','cancelado':'Cancelado','reembolsado':'Reembolsado','en_revision':'En revisión'}.get(payment.state if payment else 'pendiente', 'Pendiente de verificación') }}</b>. La entrega se coordina con ROCSUR.</p>
+{% if payment_error %}<p class="notice" role="alert">{{ payment_error }}</p>{% endif %}
+{% if mp_enabled and payment and payment.state in ('pendiente','rechazado','pagado','en_revision') %}
+<form method="post" action="{{ url_for('mercado_pago_checkout', order_id=order.id) }}">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  {% if order.status == 'pendiente' and payment.state in ('pendiente','rechazado') %}<button class="primary" name="action" value="checkout">Continuar a Mercado Pago →</button>{% endif %}
+  <button class="secondary" name="action" value="refresh">Actualizar estado del pago</button>
+</form>
+{% endif %}
+{% else %}<p>Envío: por coordinar. Método solicitado: {{ order.payment_method }}. No se ha realizado ningún cobro automático.</p><a class="primary" href="{{ wa }}?{{ {'text':'Hola Rocsur, registré el pedido '+order.order_number+'. Quiero confirmar precio, disponibilidad, entrega y pago por '+order.payment_method+'.'}|urlencode }}">Confirmar con Rocsur por WhatsApp ↗</a>{% endif %}<a href="/mis-pedidos">Consultar el estado de mi pedido</a></div></div>{% endblock %}

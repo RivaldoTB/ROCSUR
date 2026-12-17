@@ -1,0 +1,13 @@
+<link rel="stylesheet" href="/static/customer-chat.css?v=5">
+<button id="chat-open" type="button" aria-expanded="false" aria-controls="rocsur-chat"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.5-3A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 11.5h.01m3.5 0h.01m3.5 0h.01"/></svg>Asistente ROCSUR</button>
+<section id="rocsur-chat" aria-labelledby="chat-title" hidden>
+  <header class="chat-heading"><div><small>ROCSUR / ASESOR DE COMPRAS</small><h2 id="chat-title">Tu próximo equipo empieza aquí.</h2><p>Encuentra · compara · prepara tu compra</p></div><div class="chat-heading-tools"><button type="button" id="chat-reset" aria-label="Empezar una nueva consulta" title="Nueva consulta">↺</button><button type="button" id="chat-close" aria-label="Cerrar asistente">×</button></div></header>
+  <nav class="chat-shortcuts" aria-label="Acciones del asistente"><button type="button" data-chat-quick="guide">✦ Elegir equipo</button><button type="button" data-chat-quick="cart">▣ Mi carrito</button><button type="button" data-chat-quick="offers">ϟ Ofertas</button><button type="button" data-chat-quick="orders">↗ Mis pedidos</button><a href="https://wa.me/51950407244?text=Hola%20ROCSUR%2C%20necesito%20asesor%C3%ADa%20para%20elegir%20un%20equipo." target="_blank" rel="noopener noreferrer">Asesor ↗</a></nav>
+  <div id="chat-preferences" class="chat-preferences" aria-label="Preferencias de búsqueda" hidden></div>
+  <div id="chat-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+  <p id="chat-working" role="status" hidden>Consultando tu selección…</p>
+  <div id="chat-selection" class="chat-selection" hidden><span id="chat-selection-count"></span><button type="button" id="chat-compare">Comparar</button><button type="button" id="chat-quote">Cotizar</button><button type="button" id="chat-clear-selection" aria-label="Quitar selección">×</button></div>
+  <form id="chat-form"><label for="chat-input" class="sr-only">Tu consulta</label><input id="chat-input" maxlength="600" required placeholder="Una laptop ASUS hasta S/ 4000…" autocomplete="off"><button type="submit" aria-label="Enviar consulta">↗</button></form>
+  <p class="chat-disclaimer">Precios y stock referenciales. Pago y entrega se confirman con ROCSUR. <a href="/ayuda">Ayuda</a></p>
+</section>
+<script defer src="/static/customer-chat.js?v=4"></script>

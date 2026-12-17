@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block content %}
+{% set registering = request.args.get('modo') == 'registro' %}
+<section class="account-panel" style="max-width:540px;margin:40px auto;padding:24px">
+  <p class="eyebrow">ROCSUR / MI CUENTA</p>
+  {% if session.customer_id %}
+    <h1>Mi cuenta</h1>
+    <p>Hola, {{ session.customer_name }}.</p>
+    <p><a href="/mis-pedidos">Consultar el estado de un pedido</a></p>
+    <button id="account-logout" type="button" class="primary">Cerrar sesión</button>
+  {% else %}
+    <h1>{{ 'Crea tu cuenta' if registering else 'Inicia sesión' }}</h1>
+    <nav aria-label="Acceso a tu cuenta" style="display:flex;gap:16px;flex-wrap:wrap;margin:16px 0">
+      <a href="/cuenta" {% if not registering %}aria-current="page"{% endif %}>Iniciar sesión</a>
+      <a href="/cuenta?modo=registro" {% if registering %}aria-current="page"{% endif %}>Registrarme</a>
+    </nav>
+    <form id="customer-account" method="post">
+      {% if registering %}
+      <label>Nombre
+        <input name="name" autocomplete="name" required minlength="2" maxlength="100">
+      </label>
+      {% endif %}
+      <label>Correo electrónico
+        <input name="email" type="email" autocomplete="email" required maxlength="200">
+      </label>
+      <label>Contraseña
+        <input name="password" type="password" autocomplete="{{ 'new-password' if registering else 'current-password' }}" required maxlength="128"
+          {% if registering %}minlength="12" aria-describedby="account-password-hint"{% endif %}>
+      </label>
+      {% if registering %}<p id="account-password-hint">Usa al menos 12 caracteres.</p>{% endif %}
+      <button type="submit" class="primary" name="action" value="{{ 'register' if registering else 'login' }}" style="margin-top:16px">
+        {{ 'Crear cuenta' if registering else 'Iniciar sesión' }}
+      </button>
+    </form>
+  {% endif %}
+  <p id="account-status" role="status"></p>
+</section>
+{% if not config.CHATBOT_ENABLED %}<script defer src="/static/customer-chat.js?v=4"></script>{% endif %}
+{% endblock %}
+

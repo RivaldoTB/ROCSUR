@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="container utility empty"><span class="eyebrow">{{ code }}</span><h1>{{ 'No encontramos esa página.' if code==404 else 'No se pudo completar la solicitud.' }}</h1><p>Actualiza la página e inténtalo de nuevo.</p><a class="primary" href="/">Volver al inicio →</a></div>{% endblock %}

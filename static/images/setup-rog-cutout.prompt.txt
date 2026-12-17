@@ -1,0 +1,5 @@
+EDIT TARGET: attached purple RGB full gaming setup. Remove ONLY the white background and the white tabletop floor to create a clean transparent alpha cutout for compositing onto a dark website hero video. Preserve exactly the same complete gaming tower, monitor with its original illustrated screen, keyboard, mouse, headset and headset stand, all existing branding and details, their arrangement, angle, scale and purple lighting. Do not redesign equipment, do not add text or new objects. Preserve every product fully within canvas with a small transparent margin. Transparent gaps between all components including monitor stand and gaps around headset stand. Sharp natural product edges. No white rectangle, no new background, no opaque floor. Output transparent PNG.
+
+Tool: built-in image_gen, edit with transparent_background=true.
+Original: setup-rog-original.png
+Output: setup-rog-cutout.png

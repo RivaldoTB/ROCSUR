@@ -1,0 +1,30 @@
+ROCSUR — visual resources
+
+Roboto Condensed variable font: Google Fonts / Christian Robertson and contributors.
+SIL Open Font License 1.1. See fonts/OFL-RobotoCondensed.txt.
+Source: https://github.com/google/fonts/tree/main/ofl/robotocondensed
+
+Campaign landscape: Mount Everest as seen from Drukair2 PLW edit.jpg.
+Original photographer: shrimpo1967; derivative work: Papa Lima Whiskey 2.
+License: Creative Commons Attribution-ShareAlike 2.0 Generic.
+https://creativecommons.org/licenses/by-sa/2.0/
+Source: https://commons.wikimedia.org/wiki/File:Mount_Everest_as_seen_from_Drukair2_PLW_edit.jpg
+The downloaded 1280px thumbnail is redistributed with its original license.
+Presentation changes: CSS cropping to banner proportions and a translucent blue overlay.
+These presentation changes to the photograph are available under CC BY-SA 2.0.
+
+Catalog product images were provided by the store owner and remain part of the existing catalog.
+The reference for layout is https://rog.asus.com/pe/ . ROCSUR is the store brand.
+The ROG logo in brands/rog.svg is reproduced from the official header SVG at
+https://rog.asus.com/pe/ at the store owner's request. Its fill color is set to red.
+It appears only with ROG-branded or explicitly ROG-inspired catalog products.
+ROG and Republic of Gamers are ASUS trademarks. This mark is not covered by the
+open licenses of the font and landscape. ROCSUR remains the store brand.
+ASUS accounts, sales claims and services are not represented as ROCSUR services.
+
+Brand showcase logos: Simple Icons project (CC0), https://github.com/simple-icons/simple-icons . Local SVG assets and individual sources in static/brands/manifest.json; license in static/brands/LICENSE-simple-icons.md. Brand trademarks belong to their respective owners.
+Gigabyte wordmark: https://commons.wikimedia.org/wiki/File:Gigabyte_Technology_logo_20080107.svg ; PD-textlogo, contributor Koman90. Original product photography retained.
+
+Campaign video and setup illustrations supplied by the store owner, used as promotional compositions. They do not describe a specific purchasable hardware configuration. Consult each product sheet for included components.
+Predator vector: Acer official header, https://images.acer.com/is/content/acer/predator (https://www.acer.com/us-en/predator).
+Alienware icon: Simple Icons, https://cdn.simpleicons.org/alienware/ffffff?viewbox=auto, CC0 project. Trademarks belong to their respective owners.

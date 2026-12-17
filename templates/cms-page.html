@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<article style="max-width:900px;padding:32px;margin:auto"><p>ROCSUR / CONTENIDOS</p><h1>{{ item.title }}</h1>{% for paragraph in item.payload.get('paragraphs',[]) %}<p>{{ paragraph }}</p>{% endfor %}</article>{% endblock %}
